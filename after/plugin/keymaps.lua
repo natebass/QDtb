@@ -3,16 +3,6 @@
 --- @module "config.keymaps"
 
 local map = vim.keymap.set
--- Special {{{
--- Package JSON Check
-local pj = require("plugins.QDtb.package_json")
-map("n", "<leader>z", pj.check_npm_project, { desc = "Check if NPM project." })
--- Focus & Leap
-require("focus").setup()
-map({ "n", "x", "o" }, "S", "<plug>(leap-backward)")
-map({ "n", "x", "o" }, "gs", "<plug>(leap-from-window)")
-map({ "n", "x", "o" }, "gS", "<plug>(leap)")
--- }}}
 -- User Leader Mappings {{{
 map("n", "<leader>A", "")
 map("n", "<leader>a", "<cmd>silent !npx prettier --write % &<CR>", { silent = true })
@@ -128,7 +118,6 @@ map({ "n", "v" }, "Q", ":qa<cr>")
 map({ "n", "v" }, "q", ":q<cr>")
 map("n", "R", "'azo")
 map("n", "r", "/")
-map({ "n", "x", "o" }, "s", "<Plug>(leap)")
 map("n", "U", "<cmd>cd %:p:h<CR>")
 map("n", "V", "A")
 map("n", "X", "x")
