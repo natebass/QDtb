@@ -32,10 +32,6 @@
       "rev": "561751e839b99a4baca36b9d963166b66d2536a6",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
-    "nerdtree": {
-      "rev": "690d061b591525890f1471c6675bcb5bdc8cdff9",
-      "src": "https://github.com/preservim/nerdtree"
-    },
     "nvim-lspconfig": {
       "rev": "a9bb4d5f4276aa5cddc015faa3ecc5a7b5a26b14",
       "src": "https://github.com/neovim/nvim-lspconfig"

@@ -8,7 +8,6 @@ vim.pack.add({
 	"https://github.com/vague2k/vague.nvim",
 	"https://github.com/nvim-lua/plenary.nvim",
 	"https://github.com/nvim-telescope/telescope.nvim",
-	"https://github.com/preservim/nerdtree",
 	"https://github.com/junegunn/goyo.vim",
 	"https://github.com/junegunn/limelight.vim",
 	"https://github.com/Mofiqul/vscode.nvim",
@@ -28,20 +27,6 @@ local function map_commands(package, commands)
 end
 map_commands("goyo.vim", { "Goyo" })
 map_commands("limelight.vim", { "Limelight" })
-map_commands("nerdtree", {
-	"NERDTree",
-	"NERDTreeClose",
-	"NERDTreeCWD",
-	"NERDTreeExplore",
-	"NERDTreeFind",
-	"NERDTreeFocus",
-	"NERDTreeFromBookmark",
-	"NERDTreeMirror",
-	"NERDTreeRefreshRoot",
-	"NERDTreeToggle",
-	"NERDTreeToggleVCS",
-	"NERDTreeVCS",
-})
 map_commands("true-zen.nvim", { "TZAtaraxis", "TZFocus", "TZMinimalist", "TZNarrow" })
 map_commands("vim-startify", { "SClose", "SDelete", "SLoad", "SSave", "Startify", "StartifyDebug" })
 vim.api.nvim_create_autocmd("CmdUndefined", {

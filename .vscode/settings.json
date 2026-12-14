@@ -389,7 +389,13 @@
         "xironajax",
         "yanky",
         "yoshida",
-        "zozz"
+        "zozz",
+        "liststyle",
+        "altv",
+        "keepdir",
+        "termcodes",
+        "lnum",
+        "Lexplore"
     ],
     "files.associations": {
         "**/colors/domscheme-main/windows_terminal_*": "plaintext"
