@@ -88,6 +88,30 @@ vim.keymap.set({ 'x', 'o' }, 'an', function()
     opts = require('leap.user').with_traversal_keys('n', 'N')
   }
 end)
+
+
+
+
+local function show_messages_in_buffer()
+  local messages = vim.fn.execute("messages")
+  local lines = vim.split(messages, "\n")
+
+  -- Create an unlisted scratch buffer
+  local buf = vim.api.nvim_create_buf(false, true)
+  vim.api.nvim_buf_set_lines(buf, 0, -1, false, lines)
+
+  -- Set buffer options
+  vim.bo[buf].filetype = "messages"
+  vim.bo[buf].buftype = "nofile"
+  vim.bo[buf].bufhidden = "wipe"
+
+  -- Open in a split window
+  vim.cmd("split")
+  vim.api.nvim_win_set_buf(0, buf)
+end
+
+-- Keymap: Press <leader>om to open messages in a split buffer
+vim.keymap.set("n", "<leader>O", show_messages_in_buffer, { desc = "Open messages in buffer" })
 -- }}}
 -- Footer
 -- vim:foldmethod=marker:foldlevel=1
