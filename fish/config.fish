@@ -14,3 +14,8 @@
 #                       (JJJ| \UUU)
 #                        (UU)'
 #
+
+string match -q "$TERM_PROGRAM" "kiro" and . (kiro --locate-shell-integration-path fish)
+
+# set -gx JAVA_HOME /home/nwb/Downloads/
+
