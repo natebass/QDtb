@@ -1,7 +1,7 @@
 --- Add packages with the native Neovim package manager.
 vim.pack.add({
-	"https://github.com/echasnovski/mini.nvim",
-	{ src = "https://codeberg.org/andyg/leap.nvim", name = "leap.nvim" },
+	"https://github.com/nvim-mini/mini.nvim",
+	"https://codeberg.org/andyg/leap.nvim"
 }, { load = true })
 vim.pack.add({
 	"https://github.com/mhinz/vim-startify",
